@@ -1,0 +1,13 @@
+{
+  "name": "discord-vote-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for tagging posts with [1]-[10] vote reactions",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  }
+}
